@@ -1,5 +1,7 @@
 # Tutorial_Unity_For_CSharpUnity + C# If Statement Tutorial
 
+<img width="1917" height="1036" alt="image" src="https://github.com/user-attachments/assets/8c3ae4fb-87ed-4a40-b0e7-205fbfc6992b" />
+
 Unity と C# を使って、プログラミング初学者向けに `if` 文の基本を学ぶためのチュートリアル用リポジトリです。
 
 ## 概要
