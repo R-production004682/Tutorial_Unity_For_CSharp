@@ -554,9 +554,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 861632160}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8c92a14a049fce146a9d591f7e1d25aa, type: 3}
+  m_Script: {fileID: 11500000, guid: 3f5f0468b4314d344be8958daf129bd8, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerDamageController_ForBool
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerDamageController
   hp: 100
   damage: 10
   renderer: {fileID: 861632163}
