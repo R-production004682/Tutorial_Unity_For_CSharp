@@ -14,7 +14,7 @@ public class PlayerDamageController : MonoBehaviour
         {
             // HP が 0 以下にならないようにする
             hp = 0;
-            Debug.Log("<color=green>ゲームオーバー！</color>");
+            Debug.Log("<color=red>ゲームオーバー！</color>");
         }
 
         // スペース Key が押下されたらダメージを受ける
@@ -24,11 +24,11 @@ public class PlayerDamageController : MonoBehaviour
             StartCoroutine(Blink()); // 実装任意
 
             hp = Mathf.Max(hp - damage, 0);
-            Debug.Log($"<color=red>被弾しました！【Player HP: {hp}】</color>");
+            Debug.Log($"<color=green>被弾しました！【Player HP: {hp}】</color>");
 
             if (hp <= 0)
             {
-                Debug.Log("<color=green>ゲームオーバー！</color>");
+                Debug.Log("<color=red>ゲームオーバー！</color>");
             }
             else if (hp <= 30)
             {
